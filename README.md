@@ -1,13 +1,13 @@
-# Roman 'muso.sk' Kováč
+Roman 'muso.sk' Kováč
 
-muso.sk + AI team presents
+Independent automation engineer, full-stack developer, and sysadmin.
+I build and maintain real-world systems, tools, and infrastructure.
 
-### Tech Stack
-- **Node / Python / PowerShell / Bash** — Automation & scripting  
-- **SourcePawn / Lua** — Game modding  
-- **n8n / Chatwoot / HLstatsX:CE** — Self-hosted containers  
-- **WordPress (LOMP)** — Web hosting & optimization  
-- **Astro / Next / React / Tailwind** — Web app development  
-- **Windows / Linux / macOS** — Cross-platform DevOps  
+Focus:
+- Automation & scripting (Node, Python, PowerShell, Bash)
+- Linux / Windows servers & self-hosted services
+- WordPress at scale & performance
+- OSS tooling & game server infrastructure
 
-**Latest work:** [muso.sk](https://muso.sk)
+Selected projects and notes:
+https://muso.sk
